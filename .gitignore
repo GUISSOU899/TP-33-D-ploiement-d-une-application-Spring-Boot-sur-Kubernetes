@@ -1,0 +1,21 @@
+﻿# Java/Maven/Gradle
+target/
+build/
+.gradle/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs / env
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# Kubernetes / Helm / local clusters
+*.tgz
+charts/
+**/.kube/
